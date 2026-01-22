@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Future Me</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f0f0f, #1f1f3a);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 30px;
+      border-radius: 16px;
+      width: 90%;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      opacity: 0.85;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 999px;
+      background: #7c7cff;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(124,124,255,0.4);
+    }
+
+    .msg {
+      margin-top: 20px;
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🚀 Future Me</h1>
+    <p>Coding. Learning. Building cool stuff.</p>
+    <button onclick="motivate()">Click for motivation</button>
+    <div class="msg" id="msg"></div>
+  </div>
+
+  <script>
+    const messages = [
+      "You’re doing better than you think.",
+      "Every pro coder started confused.",
+      "Small code today, big skills tomorrow.",
+      "Consistency > talent.",
+      "This repo is proof you showed up."
+    ];
+
+    function motivate() {
+      const random = Math.floor(Math.random() * messages.length);
+      document.getElementById("msg").textContent = messages[random];
+    }
+  </script>
+</body>
+</html>
